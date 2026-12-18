@@ -1,0 +1,14 @@
+/* Blueprint & Materials draft helpers for v3 staging */
+.blueprint-grid {
+  background-image:
+    linear-gradient(to right, rgba(214,211,205,0.35) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(214,211,205,0.35) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+.material-swatch {
+  height: 48px;
+  border: 1px solid #d6d3cd;
+  border-radius: 0.5rem;
+  background-size: cover;
+  background-position: center;
+}

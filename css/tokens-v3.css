@@ -1,0 +1,17 @@
+/* Design System v3 — Blueprint & Materials */
+:root {
+  --color-paper: #f8f6f1;
+  --color-surface: #ffffff;
+  --color-ink: #1c1917;
+  --color-muted: #57534e;
+  --color-grid: #d6d3cd;
+  --color-accent: #b45309;
+  --color-accent-soft: #f7f3e8;
+  --color-wood: #a16207;
+  --color-success: #166534;
+  --color-error: #991b1b;
+  --radius: 0.5rem;
+  --radius-card: 0.75rem;
+  --shadow-card: 0 8px 24px rgba(15,23,42,0.08);
+  --transition: 220ms ease-in-out;
+}
